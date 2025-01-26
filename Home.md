@@ -1,7 +1,7 @@
 |**Programmable Web Project** <br/>   *Spring 2025*||
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
-|**Project title** |    |                       
+|**Project title** |  Hour Logger API  |                       
 |Author 1 name|         |                 
 |Author 2 name|         |                
 |Author 3 name|         |                   
