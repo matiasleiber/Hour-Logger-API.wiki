@@ -77,20 +77,11 @@ This section is important because it outlines the concepts that you will later i
 ---
 
 ## API uses
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
 
-<bloquote>
-Describe at least one client and one service that could use your Web API. You must explain here what is the functionality provided by the client/service, and how it uses the Web API to implement this functionality. 
-</bloquote>
-
-</details>
 
 ---
 
-:pencil2: *Write your text here*
+There are multiple similar APIs because basically the API that so many workplaces use to track their workers' hours. One with pretty similar functionalities is My Hours API v1.1 https://documenter.getpostman.com/view/8879268/TVmV4YYU. The API allows you to create projects and under projects you can create multiple tasks. For these tasks you can then add hours for each day. There are a lot of functionalities in the API so we do not explain everything in detail, but the idea is that employee logs their daily/weekly/monthly hours to the API and the data is used then to billing customers, paying the employee's paycheck and evaluating the projects (if they bring in money or if they are expensive to the company).     From the documentation we can see that the API uses pure REST architecture using the HTTP methods GET, POST, PUT and DELETE. Also it uses JSON format in transferring data. We can also see that the structure of the API that every single operation works on its own and they are not dependening on each other. This points out that the structure is indeed stateless, which is pointing to pure REST architecture.
 
 
 
