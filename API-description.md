@@ -39,12 +39,7 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 
 # RESTful API description
 ## Overview
-<details>
 
-
-
-
-</details>
 
 ---
 
