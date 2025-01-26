@@ -40,9 +40,7 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 # RESTful API description
 ## Overview
 <details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
+
 
 
 
