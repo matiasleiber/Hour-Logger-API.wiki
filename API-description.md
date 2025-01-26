@@ -72,7 +72,9 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+![kuva](https://github.com/user-attachments/assets/0f34be06-a1f0-49e2-8f36-172b4a6c0a55)
+
+API allows user to log hours to certain activities. Activities are grouped to categories. There can be 0 or more activities in the category. Category is the upper-level concept for the activities that roughly divides the activities to different types. Activity is then linked to every single log, that is the single entry added by the user. Log holds in start and end time of the log with the user information. There can also be optional comments added to single log. User can also access the time reports that construct the visuals shown to the user. Time report holds information about the logs in certain time period. For example you take certain month and the time report groups all the logs from that time period for certain user.
 
 ---
 
@@ -81,9 +83,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-![kuva](https://github.com/user-attachments/assets/ee4c0cf1-72d8-401c-9f57-c5248b31cec3)
 
-API allows user to log hours to certain activities. Activities are grouped to categories. There can be 0 or more activities in the category. Category is the upper-level concept for the activities that roughly divides the activities to different types. Activity is then linked to every single log, that is the single entry added by the user. Log holds in start and end time of the log with the user information. There can also be optional comments added to single log. User can also access the time reports that construct the visuals shown to the user. Time report holds information about the logs in certain time period. For example you take certain month and the time report groups all the logs from that time period for certain user.
 
 
 
