@@ -81,29 +81,18 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-There are multiple similar APIs because basically the API that so many workplaces use to track their workers' hours. One with pretty similar functionalities is My Hours API v1.1 https://documenter.getpostman.com/view/8879268/TVmV4YYU. The API allows you to create projects and under projects you can create multiple tasks. For these tasks you can then add hours for each day. There are a lot of functionalities in the API so we do not explain everything in detail, but the idea is that employee logs their daily/weekly/monthly hours to the API and the data is used then to billing customers, paying the employee's paycheck and evaluating the projects (if they bring in money or if they are expensive to the company).     From the documentation we can see that the API uses pure REST architecture using the HTTP methods GET, POST, PUT and DELETE. Also it uses JSON format in transferring data. We can also see that the structure of the API that every single operation works on its own and they are not dependening on each other. This points out that the structure is indeed stateless, which is pointing to pure REST architecture.
+
 
 
 
 ## Related work
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
 
-<bloquote>
-Find at least one API that resembles the functionality provided by yours. Explain in detail the functionality provided by the API. Classify the API according to its type (RPC, CRUD REST, pure REST, hypermedia driven ...) justifying your selection. Provide at least one example client that uses this API.
-
-The purpose of this task is to get more familiar with what an API is. This will be helpful in describing your own API. Therefore, it is recommended to do this section after you have decided the topic of your project but before writing your API description.
-</bloquote>
-
-</details>
 
 ---
 
 
 
-:pencil2: *Write your text here*
+There are multiple similar APIs because basically the API that so many workplaces use to track their workers' hours. One with pretty similar functionalities is My Hours API v1.1 https://documenter.getpostman.com/view/8879268/TVmV4YYU. The API allows you to create projects and under projects you can create multiple tasks. For these tasks you can then add hours for each day. There are a lot of functionalities in the API so we do not explain everything in detail, but the idea is that employee logs their daily/weekly/monthly hours to the API and the data is used then to billing customers, paying the employee's paycheck and evaluating the projects (if they bring in money or if they are expensive to the company).     From the documentation we can see that the API uses pure REST architecture using the HTTP methods GET, POST, PUT and DELETE. Also it uses JSON format in transferring data. We can also see that the structure of the API that every single operation works on its own and they are not dependening on each other. This points out that the structure is indeed stateless, which is pointing to pure REST architecture.
 
 ---
 
