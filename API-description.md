@@ -44,17 +44,13 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
 
-<bloquote>
 
-Everything needs to be tracked these days and hour logger API offers functionality that helps you track how you have used your precious time. With hour logger API you can log and track your how you spend your days. For example after a day you just log what activities you have done and which times. The activities are categorized in different sections depending on the action for example: exercise, work, cleaning and etc. API's main responsibilities are logging those activities in to the database and getting the grouped information for the user that show how the hours have been spent. This kind of API could be part of larger social media platform for example where you can share or compare your hours spent with your friends or even strangers. The activities you log could also be used as data that specifies what posts or adds the user could be interested in.
-
-</bloquote>
 
 </details>
 
 ---
 
-:pencil2: *Write your description here*
+Everything needs to be tracked these days and hour logger API offers functionality that helps you track how you have used your precious time. With hour logger API you can log and track your how you spend your days. For example after a day you just log what activities you have done and which times. The activities are categorized in different sections depending on the action for example: exercise, work, cleaning and etc. API's main responsibilities are logging those activities in to the database and getting the grouped information for the user that show how the hours have been spent. This kind of API could be part of larger social media platform for example where you can share or compare your hours spent with your friends or even strangers. The activities you log could also be used as data that specifies what posts or adds the user could be interested in.
 
 ---
 
