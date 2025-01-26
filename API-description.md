@@ -65,7 +65,9 @@ API allows user to log hours to certain activities. Activities are grouped to ca
 ---
 
 
+One possible client could be a mobile productivity app. Hour Logger API provides functionality to log users activity on the go, the app displays daily or weekly summaries of time spent by category and users can set personal goals. API usage could be creating time entries by POSTing, fetching summaries by GET commands and managing categories by POSTing.
 
+Service could be a personal data aggregator. Functionality would be to consolidate hour logger data with other sources like fitness trackers and displays insights like trends in work and leisure hours. API usage could be fetching activity logs with GET and combining and analyzing retrieved data with others systems to generate personalized recommendations.
 
 
 
