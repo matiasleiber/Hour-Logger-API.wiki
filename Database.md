@@ -87,6 +87,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ||||||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+![kuva](https://github.com/user-attachments/assets/70491997-85d6-4a6a-94d6-e55141633dad)
 
 ---
 
