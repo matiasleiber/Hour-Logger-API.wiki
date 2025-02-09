@@ -59,6 +59,13 @@ Our database has 5 distinct models. User model holds in the user's credentials: 
 |username|String|Primary key, Not Null, Unique|User's username|Primary key|-|
 |Password|String|Not Null|User's password|-|-|
 
+Category: represents a classification for activities.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:-------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|name|String|Unique, Not Null|Category identifier|Primary key|-|
+|description|String|Nullable|Category explanation|-|-| 
+
 Activity
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
