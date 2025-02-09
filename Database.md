@@ -99,22 +99,14 @@ TimeReport: summary of logs within a specific time period
 
 
 
+![kuva](https://github.com/user-attachments/assets/70491997-85d6-4a6a-94d6-e55141633dad)
+
 
 </details>
 
 ---
 
-:pencil2: *The table can have the following structure*
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
-![kuva](https://github.com/user-attachments/assets/70491997-85d6-4a6a-94d6-e55141633dad)
 
 ---
 
