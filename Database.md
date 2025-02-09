@@ -52,6 +52,12 @@ You can get a maximum of 5 points after completing this section. More detailed e
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
+Our database has 5 distinct models. User model holds in the user's credentials: username and password. Username works as a Primary Key at this instant and must be unique. Password is simply user's password string. Both values must be less than 32 marks.
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:-------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|username|String|Primary key, Not Null, Unique|User's username|Primary key|-|
+|Password|String|Not Null|User's password|-|-|
+
 Activity
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
