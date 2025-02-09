@@ -160,5 +160,5 @@ AI was used to resolve some errors in the database creation.
 |model creation and database setup|Roope Karjalainen|4| 
 |meeting and writing wiki|Roope Karjalainen|2| 
 |meeting and writing wiki|Tuukka Rauhala|3| 
-|||| 
+|meeting and writing README.md|Matias Leiber|3| 
 |||| 
