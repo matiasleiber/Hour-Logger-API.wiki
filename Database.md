@@ -150,6 +150,8 @@ TimeReport: summary of logs within a specific time period
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+AI was used to resolve some errors in the database creation.
+
 ---
 
 ## Resources allocation 
