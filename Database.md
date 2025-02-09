@@ -66,7 +66,7 @@ Category: represents a classification for activities.
 |name|String|Unique, Not Null|Category identifier|Primary key|-|
 |description|String|Nullable|Category explanation|-|-| 
 
-Activity
+Activity: represents activity that can be logged under a specific category
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:-------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -87,6 +87,14 @@ Log
 |EndTime|datetime|Not Null|Logged entry's end time|-|-| 
 |Comments|string|nullable|Freely added comments for the action|-|-| 
 
+TimeReport: summary of logs within a specific time period
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:-------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|rid|Integer|Primary key, Auto-increment|Unique identifier for the time report|Unique|-|
+|user_id|String|Not Null, Foreign key|The user who's log is summarized|References User.username|Foreign key (User)| 
+|start_time|DateTime|Not Null|Start time of the report period|-|-|
+|end_time|DateTime|Not Null|End time of the report period|-|-|
 
 
 
