@@ -52,6 +52,16 @@ You can get a maximum of 5 points after completing this section. More detailed e
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
+Activity
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:-------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|name|String|Primary key, Not Null|Activity name|Primary key|-|
+|category_name|String|Not Null, Foreign key|Category of the activity|References Category.name|Foreign key (Category)| 
+|description|String|Nullable|Details of the activity|-|-| 
+
+
+
 
 <bloquote>
 Describe your database. The documentation must include:
