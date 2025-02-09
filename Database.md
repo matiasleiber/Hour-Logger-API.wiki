@@ -157,8 +157,8 @@ AI was used to resolve some errors in the database creation.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|model creation and database setup|Roope Karjalainen|4| 
+|meeting and writing wiki|Roope Karjalainen|2| 
 |||| 
 |||| 
 |||| 
