@@ -74,6 +74,19 @@ Activity
 |category_name|String|Not Null, Foreign key|Category of the activity|References Category.name|Foreign key (Category)| 
 |description|String|Nullable|Details of the activity|-|-| 
 
+Log model is the single entry that hold in the information the user has added. Simply put log is one activity done certain amount for certain user. Log model has six columns: Rid, User, Activity, StartTime, EndTime and Comments. Rid is the auto incremented primary key that is obviously int. Rid acts as a identification for our Logs. User is the username of the user that has logged the entry. User acts as foreign key and it is nullable for the case that user is deleted but we do not want to delete the logs. Activity is the name of the activity done. This also acts as a foreign key and is nullable for the same reason as User. Start and EndTime are pretty self explaining. These both are not nullable and are in datetime format. Lastly the Comments is nullable field that holds the freely added comments from the action done.
+
+Log
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:-------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Rid|int|Primary key, Not Null, auto increment|Row identificator for Log table|Primary key|-|
+|User|String|nullable, Foreign key|User's username who logged the entry|References User.username|Foreign key (User)| 
+|Activity|String|nullable, Foreign key|Logged entry's activity|References Activity.name|Foreign key (Activity)| 
+|StartTime|datetime|Not Null|Logged entry's start time|-|-| 
+|EndTime|datetime|Not Null|Logged entry's end time|-|-| 
+|Comments|string|nullable|Freely added comments for the action|-|-| 
+
 
 
 
