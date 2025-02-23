@@ -159,7 +159,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+Our API follows REST principles. Each resource can be accessed through their own URI and URI parameters. This way the client can use these unique URIs to directly access the resources. This kind of functionality is referred as restful addressability. Uniform interface is the one main principle of REST API. This means that the API uses uniformed HTTP methods and request bodies to communicate between the client and the server. In our API we use GET, POST, PUT and DELETE HTTP methods and json format as our request bodies in every resource. For example the API acts very similarly in every resource: GET method with “/activities/” URI returns list of activities and GET method with “/categories/” returns list of categories. Same uniform nature follows thorough the API and all the resources. Statelessness can be assured so that every single request works as its own and is not dependent on other requests. In our API every request using HTTP method works completely as its own and does not require for example data from other methods.
 
 ---
 
