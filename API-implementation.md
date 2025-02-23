@@ -56,8 +56,16 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|ActivityListResource   |"/activities/"|Accesses the list of activities|GET|ActivityListResource|
+|ActivityResource       |"/activities/<string:name>/<string:category>"|Searching, adding, editing and deleting activity|GET,POST,PUT,DELETE|ActivityResource|
+|CategoryListResource   |"/categories/"|Accesses the list of categories|GET|CategoryListResource|
+|CategoryResource       |"/categories/<string:name>"|Searching, adding, editing and deleting category|GET,POST,PUT,DELETE|CategoryResource|
+|UserListResource       |"/users/"|Accesses the list of users|GET|UserListResource|
+|UserResource           |"/users/<string:username>"|Searching, adding, editing and deleting user|GET,POST,PUT,DELETE|UserResource|
+|LogListResource        |"/logs/"|Accesses the list of logs|GET|LogListResource|
+|LogResource            |"/logs/<int:rid>"|Searching, adding, editing and deleting logs|GET,POST,PUT,DELETE|LogResource|
+|ReportListResource     |"/reports/"|Accesses the list of reports|GET|ReportListResource|
+|ReportResource         |"/reports/<int:rid>"|Searching, adding, editing and deleting report|GET,POST,PUT,DELETE|ReportResource|
 
 ---
 
