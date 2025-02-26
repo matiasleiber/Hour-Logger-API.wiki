@@ -57,7 +57,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |ActivityListResource   |"/activities/"|Accesses the list of activities. Add new activity.|GET, POST|ActivityListResource|
-|ActivityResource       |"/activities/<string:name>/<string:category>"|Searching, editing and deleting activity|GET,POST,PUT,DELETE|ActivityResource|
+|ActivityResource       |"/activities/<string:name>/<string:category>"|Searching, editing and deleting activity|GET,PUT,DELETE|ActivityResource|
 |CategoryListResource   |"/categories/"|Accesses the list of categories. Add new category.|GET, POST|CategoryListResource|
 |CategoryResource       |"/categories/<string:name>"|Searching, editing and deleting category|GET,PUT,DELETE|CategoryResource|
 |UserListResource       |"/users/"|Accesses the list of users. Add new user.|GET, POST|UserListResource|
