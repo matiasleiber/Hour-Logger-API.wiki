@@ -65,7 +65,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |LogListResource        |"/logs/"|Accesses the list of logs. Add new log|GET, POST|LogListResource|
 |LogResource            |"/logs/<int:rid>"|Searching and deleting log|GET,DELETE|LogResource|
 |ReportListResource     |"/reports/"|Accesses the list of reports. Add new report|GET, POST|ReportListResource|
-|ReportResource         |"/reports/<int:rid>"|Searching, editing and deleting report|GET,PUT,DELETE|ReportResource|
+|ReportResource         |"/reports/<int:rid>"|Searching and deleting report|GET,DELETE|ReportResource|
 
 ---
 
