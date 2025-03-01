@@ -140,7 +140,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-During unit testing we found couple of smaller mistakes in the api and database creation. The issues were usually non existing null checks or wrongly typed column value (in the database models). Unit testing could be utilised even better than we used it after we already created the API if we would have created some sort of test structure before implementing the actual resources and the API. This kind of test driven development utilizes the unit testing very well, so that the tests define the features we want and we have to create the functionalities complete those requirements.
+During unit testing we found couple of smaller mistakes in the api and database creation. The issues were usually non existing null checks or wrongly typed column values (in the database models). Unit testing could be utilized even better. We used it after we had already created the API. We could have created some sort of test structure before implementing the actual resources and the API. This kind of test driven development utilizes the unit testing very well, so that the tests define the requirements we want and we have in our application, and to create the functionalities we have to complete those requirements.
 
 ---
 
