@@ -254,7 +254,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Updating wiki|Roope Karjalainen|2.5h| 
 |||| 
 |||| 
 |||| 
