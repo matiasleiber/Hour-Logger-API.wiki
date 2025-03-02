@@ -142,7 +142,8 @@ In this section it is your responsibility that your API handles requests correct
 ---
 During unit testing we found couple of smaller mistakes in the api and database creation. The issues were usually non existing null checks or wrongly typed column values (in the database models). Unit testing could be utilized even better. We used it after we had already created the API. We could have created some sort of test structure before implementing the actual resources and the API. This kind of test driven development utilizes the unit testing very well, so that the tests define the requirements we want and we have in our application, and to create the functionalities we have to complete those requirements.\
 Testing coverage: \
-![kuva](https://github.com/user-attachments/assets/4fa5e234-d522-464d-adf8-be002bcb3dcf)
+![kuva](https://github.com/user-attachments/assets/4fa5e234-d522-464d-adf8-be002bcb3dcf) \
+The total test coverage is 91%, as seen from the picture. Tests were implemented for all the resources in the API.
 
 
 ---
