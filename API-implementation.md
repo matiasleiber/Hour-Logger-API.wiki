@@ -258,9 +258,11 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Updating wiki|Roope Karjalainen|2.5h| 
-|Updating wiki|Tuukka Rauhala|3h| 
+|Updating wiki|Roope Karjalainen|2.5h|
+|Writing tests|Roppe Karjalainen|2h| 
+|Updating wiki, README and Meetings|Tuukka Rauhala|3h| 
 |Writing tests|Tuukka Rauhala|4h| 
-|||| 
+|Implementing resources|Matias Leiber|4h|
+|Writing tests|Matias Leiber|2h| 
 
 
