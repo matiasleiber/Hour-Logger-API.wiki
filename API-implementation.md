@@ -258,8 +258,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Updating wiki|Roope Karjalainen|2.5h| 
-|||| 
-|||| 
+|Updating wiki|Tuukka Rauhala|3h| 
+|Writing tests|Tuukka Rauhala|4h| 
 |||| 
 
 
