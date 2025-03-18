@@ -100,6 +100,7 @@ TimeReport: summary of logs within a specific time period
 
 
 ![kuva](https://github.com/user-attachments/assets/70491997-85d6-4a6a-94d6-e55141633dad)
+![kuva](https://github.com/user-attachments/assets/48fc52e3-8d68-4205-8f05-58ffc9572f3d)
 
 
 </details>
