@@ -180,7 +180,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+:pencil2: <em>API documentation is provided in the root of the project.</em>
 
 
 ---
@@ -198,5 +198,5 @@ For all resources you must cover:
 |:------: |:----------:|:----------------:|
 |Implementing the hypermedia and state diagram|Roope Karjalainen|12h| 
 |Updating wiki and RESTful API documentation|Matias Leiber|6h| 
-|||| 
+|API documentation, updating project Wiki|Tuukka Rauhala|8h| 
 |||| 
