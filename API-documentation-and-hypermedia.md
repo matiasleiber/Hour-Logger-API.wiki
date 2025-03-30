@@ -138,7 +138,10 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+We chose Mason because it was demonstrated in the examples.
+Completing the hypermedia implementation showed major flaws in the API implementation. We were able to solve some of them: 1. the logs and reports are now under users 2. activities are now correctly routed under categories, but there are still some design flaws (mainly reports has no real purpose in the api) so linking all the states may seem little dizzy because it is. We could not resolve all the issues due to time constraints, but hopefully we can improve the implementation before the final meeting.
+The links are pretty straight forward: resources have the basic self and connection linking. User links to loglist and reportlist (this is what we managed to correct). Category links to activities listed under category. Log also has link to activity. Then the couple of connecting pieces (maybe could be called starting points) that we used are CategoryList and UserList. We linked User, LogList and ActivityList to CategoryList with categories-all. We also linked CategoryList to UserList with users-all. The adds, deletes and edits are linked as they were in the api implementation. There could be design review for all these actions but they now remain like this.
+The state diagram shows that our implementation follows full connectedness and you can basically go from any state to any other state following the links. The custom links are in the center role to provide the full connectedness.
 
 
 ---
@@ -193,7 +196,7 @@ For all resources you must cover:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Implementing the hypermedia and state diagram|Roope Karjalainen|12h| 
 |||| 
 |||| 
 |||| 
