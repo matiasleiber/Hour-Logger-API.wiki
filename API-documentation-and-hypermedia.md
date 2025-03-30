@@ -197,6 +197,6 @@ For all resources you must cover:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Implementing the hypermedia and state diagram|Roope Karjalainen|12h| 
-|Updating wiki and RestfulAPI documentation|Matias Leiber|6h| 
+|Updating wiki and RESTful API documentation|Matias Leiber|6h| 
 |||| 
 |||| 
