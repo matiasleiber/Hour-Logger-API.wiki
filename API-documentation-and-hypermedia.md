@@ -183,5 +183,5 @@ For all resources you must cover:
 |:------: |:----------:|:----------------:|
 |Implementing the hypermedia and state diagram|Roope Karjalainen|12h| 
 |Updating wiki and RESTful API documentation|Matias Leiber|6h| 
-|API documentation, updating project Wiki|Tuukka Rauhala|8h| 
+|API documentation, updating project Wiki, tests|Tuukka Rauhala|8h| 
 |||| 
