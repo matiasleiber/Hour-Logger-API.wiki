@@ -111,11 +111,10 @@ Include a state diagram of your application, with all the application states. Ea
 		</ul>
 	</li>
 </ol>
-Do not forget to include in the <a href="doc/README.md">README.md</a> the instructions on how to run your tests. Discuss briefly which were the main errors that you detected thanks to the functional testing.
+Coverage for the tests was as shown:
+![HW4coverage](https://github.com/user-attachments/assets/93ef0c06-54d1-45d2-9f09-34627b0122e6)
 
-Remember that you MUST implement a functional testing suite. A detailed description of the input / output in the a REST client plugin.
-
-In this section it is your responsibility that your API handles requests correctly. All of the supported methods for each resource should work. You also need to show that invalid requests are properly handled, and that the response codes are correct in each situation.
+More tests were written compared to the last assignment duo to the modified structure of the course work and the models as well as hypermedia implementation. Rewriting some of the tests especially in places where the API resources were modified proved to be very helpful, since it allowed us to test the new API endpoints and RESTful routes.
 </bloquote>
 
 </details>
