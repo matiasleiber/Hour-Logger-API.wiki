@@ -94,25 +94,11 @@ Include a state diagram of your application, with all the application states. Ea
 
 <bloquote>
 <strong>The code repository must contain: </strong>
-<ol>
-	<li>The code to test your RESTful API (Functional test)
-		<ul>
-			<li>The code of the test MUST be commented indicating what you are going to test in each test case.</li>
-			<li>The test must include values that force error messages</li>
-		</ul>
-	</li>
-	<li>The external libraries that you have used</li>
-	<li>We recommend to include a set of scripts to execute your tests.</li>
-	<li>A database file or the necessary files and scripts to automatically populate your database.</li>
-	<li>A <a href="documents/README.md">README.md</a> file containing:
-		<ul>
-			<li>Dependencies (external libraries)</li>
-			<li>Instructions on how to run the different tests for your application.</li>
-		</ul>
-	</li>
-</ol>
+
 Coverage for the tests was as shown:
-![HW4coverage](https://github.com/user-attachments/assets/93ef0c06-54d1-45d2-9f09-34627b0122e6)
+
+![HW4coverage](https://github.com/user-attachments/assets/f4d8eb57-9bc7-4851-8b10-ca083429c0c2)
+
 
 More tests were written compared to the last assignment duo to the modified structure of the course work and the models as well as hypermedia implementation. Rewriting some of the tests especially in places where the API resources were modified proved to be very helpful, since it allowed us to test the new API endpoints and RESTful routes.
 </bloquote>
