@@ -134,7 +134,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+I think this course was fun and provided a good foundation to planning, designing and building REST APIs. However, I think finding some of the informations and instructions in Lovelace was difficult, and sometimes it felt like the necessary information was sprinkled around between many different pages and sections in the course material, and between the Github Wiki and Lovelace. These could be improved to make important information about the course more easily accessible, but otherwise enjoyable course.
 
 ---
 
@@ -149,7 +149,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Writing reflection and feedback|2h| 
 |||| 
 |||| 
 |||| 
