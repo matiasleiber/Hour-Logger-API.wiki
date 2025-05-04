@@ -66,8 +66,10 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+I think there are a lot of improvements to be made to our project work if it were to be taken to use in an organization, for example. First of all, I think it would be good to implement a client for our API, which we were not able to do during the course due to the team's time constraints.\
 
+When thinking about new ideas or features to add to the API, I think something like real-time summaries, making and tracking goals and some visualizations (e.g. pie-charts) of the time usage of users could be valuable additions. These could help make the data in the API in itself more actionable for the users and thus also help improve engagement. When thinking about a bit more in the future, the data could be combined from other external sources like fitness watches and trackers, and also help include them automatically in the users activity logs and this also allows for the 
+hour logger to generate even more value to the users with even better insights into time-spending habits etc.
 ---
 
 ## Lessons learnt
