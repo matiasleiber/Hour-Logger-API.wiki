@@ -112,7 +112,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+Implementing the basic REST resources was pretty straightforward, since they could be copied almost one-to-one from the course exercises. Once we had a better structure for our resources and their logic writing test cases was also pretty manageable during the course of the project.
+
+Main difficulties in the project work was about the whole data modeling, and was discovered in the hypermedia integration part of the project. Implementing full connectedness and that the relationships were correct and reasonable between users, logs, activities and categories proved to be a bit challenging, and it required some major overhauls to the resource structure pretty late in the development. Linking all these resources together using Mason exposed some flaws in the API's initial design, and fixing them took more time than expected.
 
 ---
 
