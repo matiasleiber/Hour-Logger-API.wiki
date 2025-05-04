@@ -89,7 +89,8 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+If I had to start the project again, I would have taken this course in periods where I would have had more time to invest in this course. The subjects and topics covered in this course were very interesting, however we had a lot of time constraints regarding the course work due to work and other courses.\
+When thinking technologically, if I were to start this course-work again from the beginning, I think doing test-driven development could have been fun. Initially, we wrote some tests after we had already implemented the features required, which also led us to catch some bugs pretty late in the whole development. Maybe starting with tests could have helped us better define the expected behaviours and possibly also avoid some of the issues we encountered. I also recently read about the concept of test-driven development so it could have been interesting to try for myself.
 
 ---
 
