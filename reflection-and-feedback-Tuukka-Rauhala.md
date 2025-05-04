@@ -149,7 +149,7 @@ I think this course was fun and provided a good foundation to planning, designin
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|Writing reflection and feedback|2h| 
+|Writing reflection and feedback|1h| 
 |||| 
 |||| 
 |||| 
