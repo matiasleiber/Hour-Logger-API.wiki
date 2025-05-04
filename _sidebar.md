@@ -7,9 +7,8 @@
 * [DL5. API Deployment and Consumption](API-deployment-and-consumption)
 * FINAL. Reflection and evaluation
   * [Reflection and feedback. Tuukka Rauhala](reflection-and-feedback-1)
-  * [Reflection and feedback. Student 2](reflection-and-feedback-2)
-  * [Reflection and feedback. Student 3](reflection-and-feedback-3)
-  * [Reflection and feedback. Student 4](reflection-and-feedback-4)
+  * [Reflection and feedback. Matias Leiber](reflection-and-feedback-2)
+  * [Reflection and feedback. Roope Karjalainen](reflection-and-feedback-3)
 * [Extra Work](extra_work.md)
 * [Project Management and Exercises](project-management-and-exercises)
 
