@@ -8,7 +8,7 @@
 * FINAL. Reflection and evaluation
   * [Reflection and feedback. Tuukka Rauhala](reflection-and-feedback-tuukka-rauhala)
   * [Reflection and feedback. Matias Leiber](reflection-and-feedback-matias-leiber)
-  * [Reflection and feedback. Roope Karjalainen](reflection-and-feedback-3)
+  * [Reflection and feedback. Roope Karjalainen](reflection-and-feedback-roope-karjalainen)
 * [Extra Work](extra_work.md)
 * [Project Management and Exercises](project-management-and-exercises)
 
