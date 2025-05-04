@@ -66,7 +66,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-I think there are a lot of improvements to be made to our project work if it were to be taken to use in an organization, for example. First of all, I think it would be good to implement a client for our API, which we were not able to do during the course due to the team's time constraints.\
+I think there are a lot of improvements to be made to our project work if it were to be taken to use in an organization, for example. First of all, I think it would be good to implement a client for our API, which we were not able to do during the course due to the team's time constraints.
 
 When thinking about new ideas or features to add to the API, I think something like real-time summaries, making and tracking goals and some visualizations (e.g. pie-charts) of the time usage of users could be valuable additions. These could help make the data in the API in itself more actionable for the users and thus also help improve engagement. When thinking about a bit more in the future, the data could be combined from other external sources like fitness watches and trackers, and also help include them automatically in the users activity logs and this also allows for the 
 hour logger to generate even more value to the users with even better insights into time-spending habits etc.
@@ -89,7 +89,8 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-If I had to start the project again, I would have taken this course in periods where I would have had more time to invest in this course. The subjects and topics covered in this course were very interesting, however we had a lot of time constraints regarding the course work due to work and other courses.\
+If I had to start the project again, I would have taken this course in periods where I would have had more time to invest in this course. The subjects and topics covered in this course were very interesting, however we had a lot of time constraints regarding the course work due to work and other courses.
+
 When thinking technologically, if I were to start this course-work again from the beginning, I think doing test-driven development could have been fun. Initially, we wrote some tests after we had already implemented the features required, which also led us to catch some bugs pretty late in the whole development. Maybe starting with tests could have helped us better define the expected behaviours and possibly also avoid some of the issues we encountered. I also recently read about the concept of test-driven development so it could have been interesting to try for myself.
 
 ---
