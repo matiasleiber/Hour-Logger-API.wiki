@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Roope Karjalainen
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+I think there are a lot of things that could be improved in this project. First of all the idea for the final product the API could fit could be specified a little bit. After that the technical aspects of the project should be a little bit easier to improve. The database structure at the point is not excellent in the sense that the linking is a little bit confusing and the timeReport table does not hold any information really. So the timeReport could basically be removed at this point because it does not offer anything more to the API. Also I would argue about the importance of categories and activities and the importance of both and could these be included in the same table somehow. Other improvements are obviously client that is non existent at the moment and also the API implementation is not perfect obviously. So I would focus on the design aspect more and then the implementation improvements would come from there.
 
 ---
 
@@ -87,7 +87,8 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+I think we did okay in the sense that we all had pretty limited time we could invest in this project.
+I would make a clearer plan what we need and what we have to do to achieve those goals. From the get go we should inspect little more the whole project plan and not only one part at a time. If we would've known more about the resources and linking I think our database structure would've been different. So what I would change is more time and clearer plans.
 
 ---
 
@@ -108,7 +109,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+I think the project has pretty clear structure and not one part is too complex on their own. But maybe connecting the different parts was a little difficult and planning the project at the start when not studying the whole project left some mistakes in the plan. I would say easiest was the pure implementation of the project as it is pretty well documented and there is no room for larger errors.
 
 ---
 
@@ -128,7 +129,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+I would say that the structure is good and for those who have more time than myself can get much more from this course. Maybe the main improvement could be that the first part could be even more divided to planning and then starting the database implementation. So in the planning base you would provide database plan and what resources you would have.
 
 ---
 
@@ -142,7 +143,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ## Resources allocation
 |**Task** |**Estimated time**|
-|:------: |:----------------:|
+|Writing the reflection|1h|
 |||| 
 |||| 
 |||| 
