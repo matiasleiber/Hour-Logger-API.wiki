@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Matias Leiber
 
 ---
 ## Future Work
@@ -67,7 +67,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+I think our project has possible use scenarios if it were to be adopted by an organization or extended beyond the course setting. Of course it would need to be developed further. A key improvement would be the implementation of a client for our API, which we were unable to complete due to time constraints. Establishing a clear vision for the final product use case would also help guide future design decisions more effectively.
+
+This project has numerous possibilities for new features. Things like real-time summaries, goal tracking, and visualizations such as pie charts could make the API data more actionable and engaging for users. Integration with external sources like fitness trackers could further enrich the data, allowing users to log activities automatically and gain deeper insights into their time-use patterns.
 
 ---
 
@@ -87,7 +89,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+Time constraints and focus on different things heavily influenced our workflow. With more availability we could have approached many aspects differently. One key takeaway is the importance of creating a clear and comprehensive plan from the outset. Initially, we focused too much on individual components without fully understanding how they would connect, especially in terms of hypermedia and resource linking. This led to major structural revisions later in the project.
 
 ---
 
@@ -108,7 +110,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+The overall structure of the project ended up being relatively clear, and the individual components were not overly complex to implement. Especially as many were adapted directly from course exercises. Once we refined our resource structures, writing the corresponding test cases became more manageable.
+
+However, integrating different parts of the system and ensuring proper relationships between users, logs, activities, and categories proved to be a bit more difficult. These challenges became clear during the hypermedia implementation phase, where flaws in our original API design were exposed. Correcting these required significant restructuring late in the development process, which could have been avoided with a more holistic project plan from the beginning.
 
 ---
 
@@ -128,7 +132,8 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+The course offered a strong foundation in building REST APIs. The hands-on approach with progressively complex tasks made the learning experience engaging and practical. For students with more available time, the course likely provides even more depth and insight. That said, navigating the course materials was sometimes challenging. Essential information felt scattered across multiple platforms, including Lovelace and the GitHub Wiki. Consolidating key details into a more centralized and easily accessible format could enhance the learning experience. 
+
 
 ---
 
