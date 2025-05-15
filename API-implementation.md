@@ -56,15 +56,15 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|ActivityListResource   |"/activities/"|Accesses the list of activities. Add new activity.|GET, POST|ActivityListResource|
-|ActivityResource       |"/activities/<string:name>/<string:category>"|Searching, editing and deleting activity|GET,PUT,DELETE|ActivityResource|
+|ActivityListResource   |"/categories/<string:category>/activities/"|Accesses the list of activities under category. Add new activity.|GET, POST|ActivityListResource|
+|ActivityResource       |"/categories/<string:category>/activities/<string:name>/"|Searching, editing and deleting activity|GET,PUT,DELETE|ActivityResource|
 |CategoryListResource   |"/categories/"|Accesses the list of categories. Add new category.|GET, POST|CategoryListResource|
 |CategoryResource       |"/categories/<string:name>"|Searching, editing and deleting category|GET,PUT,DELETE|CategoryResource|
 |UserListResource       |"/users/"|Accesses the list of users. Add new user.|GET, POST|UserListResource|
 |UserResource           |"/users/<string:username>"|Searching, editing and deleting user|GET,PUT,DELETE|UserResource|
-|LogListResource        |"/logs/"|Accesses the list of logs. Add new log|GET, POST|LogListResource|
+|LogListResource        |"/users/<string:user>/logs/"|Accesses the list of logs under user. Add new log|GET, POST|LogListResource|
 |LogResource            |"/logs/<int:rid>"|Searching and deleting log|GET,DELETE|LogResource|
-|ReportListResource     |"/reports/"|Accesses the list of reports. Add new report|GET, POST|ReportListResource|
+|ReportListResource     |"/users/<string:user>/reports/"|Accesses the list of reports under user. Add new report|GET, POST|ReportListResource|
 |ReportResource         |"/reports/<int:rid>"|Searching and deleting report|GET,DELETE|ReportResource|
 
 ---
